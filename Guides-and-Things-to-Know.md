@@ -9,6 +9,9 @@
 
 [More GitHub Info](https://guides.github.com/) - This has some of the above guides and a few other ones that you might find helpful, but this is more of an additional resource link.
 
+# Versioning
+Starting from the 1.5.0 release of the iOS app and Keystone server we will be using the semantic versioning convention. You can read more about semantic versioning [here](http://semver.org/).
+
 # GitHub Issues Information
 ## Labels
 All of our projects have a set of standard set of Labels split into 3 categories. Below you will find the Labels and what they mean.
