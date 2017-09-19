@@ -42,7 +42,7 @@ Returns all data for the resource with the provided id.
 
 Example: `<url>/api/resources/0342739457239487`
 ___
-**PATCH**
+**PATCH**  
 `:id` is the id of the resource you are trying to modify.
 The payload would include any fields you want to modify.
 ___
@@ -51,7 +51,7 @@ ___
 Find is still a bit of a mistery to me. I will finish this one when I actually understand it.  
 ___
 ### /enumValues/:key
-**GET**
+**GET**  
 I'm not really sure on this one either.
 
 ## Resource Tags
