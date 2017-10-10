@@ -38,4 +38,4 @@ Fill in the newly created .env file with the values. If you have access to the P
 
     node keystone
 
-It may get a bson error and the server might take a little bit of time to start. Both of these things are normal. If it takes more than a few minutes for the server to start make sure you are using Node 6. If it still isn't working let us know.
+It may throw a bson error and the server might take a little bit of time to start. Both of these things are normal. If it takes more than a few minutes for the server to start make sure you are using Node 6. If it still isn't working let us know.
